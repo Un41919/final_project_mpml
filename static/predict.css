@@ -1,0 +1,135 @@
+/* === RESET DASAR === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+header {
+  background: #1f3c88;
+  padding: 1rem 0;
+  width: 100%;
+}
+
+nav {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+nav .logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #f2a365;
+}
+
+body {
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* === JUDUL === */
+h1 {
+  margin-top: 32px;
+  color: #333;
+  margin-bottom: 26px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+/* Untuk layout 2 kolom */
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-column {
+  flex: 1;
+}
+
+.form-column label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #444;
+}
+
+.form-column input,
+.form-column select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-column input:focus,
+.form-column select:focus {
+  border-color: #4a90e2;
+}
+
+/* Tombol di bawah form */
+form button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4a90e2;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #357abd;
+}
+
+/* HASIL PREDIKSI */
+h3 {
+  color: #2d572c;
+  font-weight: normal;
+  text-align: center;
+}
+hr {
+  margin-top: 18px;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+.message {
+  margin-top: 18px;
+  max-width: 400px;
+  color: #2e2e2e;
+}
